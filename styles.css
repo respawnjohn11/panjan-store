@@ -54,3 +54,4 @@
 .coming-page-glow{animation:gold-glow 5s ease-in-out infinite}
 .coming-page h1{background:linear-gradient(#fff,#dce5f0 55%,#d9a84b);color:transparent;background-clip:text;-webkit-background-clip:text}
 .coming-page .coming{position:relative;z-index:1}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.download-button{background:var(--gold);color:var(--navy);border-color:var(--gold-soft);font-weight:700}.download-button:hover{background:var(--gold-soft);color:var(--navy)}.download-note{margin:16px 0 0;font-size:14px;color:#d7deea}.download-button span{color:var(--navy)}.hero-actions .follow-button{margin-top:22px}
