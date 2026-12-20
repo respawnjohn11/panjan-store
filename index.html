@@ -2,23 +2,100 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Panjan — coming soon. An original adventure currently in development.">
-<meta name="theme-color" content="#06152d"><title>PANJAN™ — Coming Soon</title>
+<title>PANJAN™ | Beyond the Cosmic Fracture</title>
+<meta name="description" content="Collect block-built Panjans, battle in real time and build up your town. The Windows alpha is out now.">
+<meta name="theme-color" content="#1b1147">
+<meta property="og:title" content="PANJAN: Beyond the Cosmic Fracture"><meta property="og:description" content="Collect block-built Panjans, battle in real time and build up your town. The Windows alpha is out now.">
+<meta property="og:image" content="https://panjan.store/img/share.jpg"><meta property="og:url" content="https://panjan.store/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-<header class="header"><a class="brand" href="index.html#home" aria-label="Panjan home"><span class="brand-cube">✦</span><span>PANJAN<sup>™</sup></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav" aria-label="Main navigation"><a class="active" href="index.html#home">Home</a><a href="the-game.html">The Game</a><a href="index.html#showcase">Updates</a></nav></header>
-<main id="home">
-<section class="hero">
-<div class="hero-art" aria-hidden="true"><span class="floating-island island-one"></span><span class="floating-island island-two"></span><span class="crystal crystal-one"></span><span class="crystal crystal-two"></span><span class="crystal crystal-three"></span><span class="horizon"></span><span class="hero-particles"></span></div><div class="hero-shade"></div>
-<div class="hero-copy"><div class="hero-emblem"><span class="mark-cube">✦</span></div><h1>PANJAN</h1><div class="coming">ALPHA</div><div class="hero-actions"><a class="follow-button download-button" href="https://download.panjan.store/launcher/PanjanLauncher-win-Setup.exe">Download the Alpha here <span>↓</span></a><a class="follow-button" href="#follow">Follow Development <span>↗</span></a></div><p class="download-note">For Windows 10 and 11. The launcher installs the game and keeps it up to date.</p></div>
-<div class="hero-caption"><span>AN ORIGINAL WORLD FROM PANJAN</span><span>ALPHA FOR WINDOWS</span></div></section>
-<section class="showcase section" id="showcase"><div class="intro-copy">A vibrant, imaginative world brought to life in a distinctive voxel style. An all-new adventure from Panjan is currently in development.</div><div class="showcase-grid"><div class="scene-card scene-village" aria-label="A colorful voxel landscape"><span class="scene-crystal"></span><span class="scene-caption"> </span></div><div class="scene-card scene-cosmic" aria-label="A glowing crystalline world"><span class="scene-crystal"></span><span class="scene-caption"> </span></div><div class="updates-card"><div class="updates-heading"><span>✦</span> UPDATES</div><div class="updates-message">More to come.</div></div></div><div class="ornament"><span></span><b>✦</b><span></span></div></section>
-<section class="updates section" id="follow"><div class="update-icon">✧</div><div class="section-label">FOLLOW DEVELOPMENT</div><h2>Stay in the loop.</h2><p>Sign up with your email to hear from us when there is news to share.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+<a class="brand" href="#home" aria-label="Panjan home"><img src="img/icon.png" width="44" height="44" alt=""><span>PANJAN<sup>™</sup></span></a>
+<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="#panjans">Panjans</a><a href="#campaign">Campaign</a><a href="#town">Town</a><a href="#online">Online</a><a class="nav-get" href="#download">Download</a></nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+<div class="hero-copy">
+<p class="tag">Windows alpha out now</p>
+<h1>PANJAN</h1>
+<p class="hero-sub">Beyond the Cosmic Fracture</p>
+<p class="hero-line">Collect block-built Panjans, battle in real time and build up your town.</p>
+<div class="actions"><a class="btn btn-gold" href="https://download.panjan.store/launcher/PanjanLauncher-win-Setup.exe">Download the Alpha</a><a class="btn btn-blue" href="#gameplay">See gameplay</a></div>
+</div>
+<div class="hero-team" aria-hidden="true">
+<img class="h1i" src="img/leviadrift.webp" alt=""><img class="h2i" src="img/vulcanox.webp" alt=""><img class="h3i" src="img/aetherwing.webp" alt=""><img class="h4i" src="img/bloomfang.webp" alt="">
+</div>
+<canvas class="terrain" data-land="grass" aria-hidden="true"></canvas>
+</section>
+
+<section class="section dirt" id="gameplay">
+<div class="text-center"><h2>Three Panjans. One team.</h2><p class="lead">Lead them together, time their moves and use the terrain to win.</p></div>
+<figure class="frame film"><video poster="img/battle.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="Gameplay: three Panjans in a campaign battle"><source src="img/battle.mp4" type="video/mp4"></video><button class="play" type="button" aria-label="Play the clip">▶</button></figure>
+<p class="note">Captured from the alpha.</p>
+</section>
+
+<section class="section night" id="panjans">
+<div class="text-center"><h2>Meet the Panjans</h2><p class="lead">119 to discover, each with its own types, moves and personality.</p></div>
+<ul class="cards">
+<li class="card" style="--c:#ffb627"><img src="img/solphoenix.webp" alt="Solphoenix, a white and gold phoenix" loading="lazy"><h3>Solphoenix</h3><p><b class="t heat">Heat</b><b class="t saint">Saint</b></p></li>
+<li class="card" style="--c:#2f8cff"><img src="img/leviadrift.webp" alt="Leviadrift, a blue sea serpent" loading="lazy"><h3>Leviadrift</h3><p><b class="t liquid">Liquid</b><b class="t air">Air</b></p></li>
+<li class="card" style="--c:#ff8a3c"><img src="img/eclipsefang.webp" alt="Eclipsefang, a dark beast with a glowing ring on its back" loading="lazy"><h3>Eclipsefang</h3><p><b class="t phantom">Phantom</b><b class="t cosmic">Cosmic</b></p></li>
+<li class="card" style="--c:#4fe0b5"><img src="img/auroragon.webp" alt="Auroragon, a two-headed rainbow dragon" loading="lazy"><h3>Auroragon</h3><p><b class="t cosmic">Cosmic</b><b class="t saint">Saint</b></p></li>
+<li class="card" style="--c:#ff4f8b"><img src="img/bloomfang.webp" alt="Bloomfang, a green dinosaur with a flower mane" loading="lazy"><h3>Bloomfang</h3><p><b class="t venom">Venom</b><b class="t force">Force</b></p></li>
+<li class="card" style="--c:#a56bff"><img src="img/aetherwing.webp" alt="Aetherwing, a violet and gold eagle" loading="lazy"><h3>Aetherwing</h3><p><b class="t air">Air</b><b class="t saint">Saint</b></p></li>
+<li class="card" style="--c:#c79bff"><img src="img/astralyx.webp" alt="Astralyx, a sabre-toothed cat covered in crystals" loading="lazy"><h3>Astralyx</h3><p><b class="t fade">Fade</b><b class="t solid">Solid</b></p></li>
+<li class="card" style="--c:#ffe04a"><img src="img/stormjelly.webp" alt="Stormjelly, a thunder jellyfish with a crown of spikes" loading="lazy"><h3>Stormjelly</h3><p><b class="t air">Air</b><b class="t electron">Electron</b></p></li>
+</ul>
+<div class="evolve"><h3>Watch them evolve</h3>
+<ol><li><img src="img/magmalit.webp" alt="Magmalit, a small orange lava salamander" loading="lazy"><span>Magmalit</span></li><li><img src="img/cindrake.webp" alt="Cindrake, a low lava drake with horns" loading="lazy"><span>Cindrake</span></li><li><img src="img/vulcanox.webp" alt="Vulcanox, a huge winged lava dragon" loading="lazy"><span>Vulcanox</span></li></ol></div>
+</section>
+
+<canvas class="terrain join" data-land="sand" aria-hidden="true"></canvas>
+<section class="section sand" id="campaign">
+<div class="split">
+<div><h2>A world to win back</h2><p>Travel from snowy peaks to burning canyons across two campaigns and 146 levels. Beat a region’s boss and you choose where to go next.</p></div>
+<button class="frame shot" type="button" data-full="img/campaign.webp"><img src="img/campaign.webp" width="1280" height="720" alt="The campaign map with regions such as Frostfall, Evergrove and Cinderreach" loading="lazy"></button>
+</div>
+</section>
+
+<section class="section valley" id="town">
+<div class="split flip">
+<div><h2>Build up Hazel Valley</h2><p>Craft gear in the Forge, welcome new Panjans at the Attraction and perform rituals to summon more. Every building can be upgraded.</p></div>
+<button class="frame shot" type="button" data-full="img/buildings.webp"><img src="img/buildings.webp" width="1280" height="720" alt="The building menu of Hazel Valley" loading="lazy"></button>
+</div>
+<div class="trio">
+<button class="frame shot" type="button" data-full="img/town.webp"><img src="img/town.webp" width="1280" height="720" alt="Hazel Valley seen from above" loading="lazy"><span>Walk your town</span></button>
+<button class="frame shot" type="button" data-full="img/shrine.webp"><img src="img/shrine.webp" width="1280" height="720" alt="The Skill Shrine, a large round tree of skills" loading="lazy"><span>Shape your skills</span></button>
+<button class="frame shot" type="button" data-full="img/panfall.webp"><img src="img/panfall.webp" width="1280" height="720" alt="Panfall Drifter, a purple town in space" loading="lazy"><span>Reach the cosmos</span></button>
+</div>
+</section>
+
+<section class="section arena" id="online">
+<div class="text-center"><h2>Take it online, 6v6</h2><p class="lead">Hold the zone or push the cart. Play Quick Play, climb Ranked or open a room for friends.</p></div>
+<figure class="frame film"><video poster="img/match.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="Gameplay: a six against six match"><source src="img/match.mp4" type="video/mp4"></video><button class="play" type="button" aria-label="Play the clip">▶</button></figure>
+</section>
+
+<canvas class="terrain join" data-land="grass" aria-hidden="true"></canvas>
+<section class="section dirt get" id="download">
+<img class="get-pet" src="img/eclipsefang.webp" alt="" loading="lazy">
+<h2>Play the alpha</h2>
+<p class="lead">It’s early, so expect rough edges. The launcher installs the game and keeps it up to date.</p>
+<a class="btn btn-gold btn-big" href="https://download.panjan.store/launcher/PanjanLauncher-win-Setup.exe">Download for Windows</a>
+<p class="note">Windows 10 and 11. If Windows shows a warning, choose More info, then Run anyway.</p>
+<div class="panel" id="follow"><h3>Get news by email</h3>
 <form class="signup-form" action="https://formsubmit.co/sneaksjw@aol.com" method="POST">
 <input type="hidden" name="_subject" value="New PANJAN development update signup"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://panjan.store/thanks.html"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="honeypot">
-<label class="visually-hidden" for="signup-email">Your email address</label><input id="signup-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
-<label class="consent"><input type="checkbox" name="consent" value="I agree to receive occasional PANJAN development updates by email." required><span>I agree to receive occasional development updates by email.</span></label>
-<button type="submit" class="signup-submit">Keep me updated <span>→</span></button></form><span class="community-note">We'll only use your email for occasional PANJAN news. Unsubscribe at any time.</span></section></main>
-<footer class="footer"><a class="brand footer-brand" href="index.html#home"><span class="brand-cube">✦</span><span>PANJAN<sup>™</sup></span></a><span>© <span id="year"></span> PANJAN™. All rights reserved.</span><a href="index.html#home">Back to top ↑</a></footer><script src="script.js"></script></body></html>
+<label class="visually-hidden" for="signup-email">Your email address</label><div class="row"><input id="signup-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required><button type="submit" class="btn btn-green">Keep me updated</button></div>
+<label class="consent"><input type="checkbox" name="consent" value="I agree to receive occasional PANJAN development updates by email." required><span>I agree to receive occasional development updates by email. Unsubscribe at any time.</span></label>
+</form></div>
+</section>
+</main>
+<footer class="footer"><span>© <span id="year">2026</span> PANJAN™. All rights reserved.</span><a href="#home">Back to top</a></footer>
+<dialog class="viewer" aria-label="Picture"><button type="button" class="viewer-close" aria-label="Close">×</button><img alt=""></dialog>
+<script src="script.js?v=2"></script></body></html>
