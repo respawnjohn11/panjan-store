@@ -1,3 +1,6 @@
+/* fonts served from this site, so visitors' addresses don't reach a font service. Both under the Open Font License, see fonts/ */
+@font-face{font-family:Bungee;font-weight:400;font-display:swap;src:url(fonts/bungee.woff2) format('woff2')}
+@font-face{font-family:"DM Sans";font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans.woff2) format('woff2')}
 :root{
   --night:#1b1147;--deep:#110a30;--violet:#4a2fae;--gold:#ffc43d;--gold-dark:#b9761a;--cream:#fff6e0;--ink:#1c1330;
   --sky:#6fd0ff;--dirt:#6c4f3c;--step:8px;
