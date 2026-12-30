@@ -110,3 +110,6 @@ p{margin:0}
   .play{right:16px;bottom:16px;width:44px;height:44px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* news sign-up: the age question */
+.age{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}.age select{border:4px solid #8f6b52;background:#fff;color:#1c1330;font:500 18px "DM Sans",sans-serif;padding:10px 12px}.age select:focus{border-color:var(--sky);outline:0}.consent a{color:var(--gold)}.signup-says:empty{display:none}

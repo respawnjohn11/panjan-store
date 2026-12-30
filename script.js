@@ -42,3 +42,16 @@ function ground(c){
 }
 const grounds=[...document.querySelectorAll(".terrain")];const draw=()=>grounds.forEach(ground);draw();
 let lastW=innerWidth;addEventListener("resize",()=>{if(innerWidth!==lastW){lastW=innerWidth;requestAnimationFrame(draw)}});
+
+// news sign-up: the age answer stays in this browser and is never sent. Under 13 nothing is sent at all, and the form stays closed until the tab is closed
+const news=document.querySelector(".signup-form");
+if(news){
+  const age=document.getElementById("signup-age"),says=news.querySelector(".signup-says");
+  const close=()=>{news.querySelector("#signup-email").value="";news.querySelectorAll("input,select,button").forEach(e=>e.disabled=true);says.textContent="Thanks for your interest! We can’t add you to the email list, but you’ll find all the news on this page."};
+  let shut=false;try{shut=sessionStorage.getItem("news")==="closed"}catch{}
+  if(shut)close();
+  news.addEventListener("submit",e=>{
+    if(age.value==="b"||age.value==="c"){news.action=news.dataset.to;return}
+    e.preventDefault();if(age.value==="a"){try{sessionStorage.setItem("news","closed")}catch{}close()}
+  });
+}
