@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>For parents | PANJAN™</title>
+<meta name="description" content="Parental controls for PANJAN: purchases, online play, friend requests and online time."><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#1b1147"><link rel="icon" type="image/png" href="img/icon.png">
+<link rel="stylesheet" href="styles.css?v=6"><style>
+.night,.night:before,.night:after{background-image:none!important}.pc{max-width:820px;margin:0 auto;padding:44px 22px 72px}.pc h1{font-size:clamp(28px,5vw,44px);margin:0 0 10px}.pc h2{font-size:22px;margin:34px 0 8px}.pc h3{font-size:19px;margin:26px 0 6px}.pc p,.pc li{line-height:1.6;margin:0 0 12px;max-width:68ch}.pc ul{padding-left:22px}.pc a{color:#ffd65a}
+.pbox{background:#2a1c66;padding:22px;margin:18px 0;--step:8px;clip-path:var(--cut)}.pbox>h2:first-child{margin-top:0}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0}
+.pc label{display:block;font-weight:700;margin:14px 0}.pc input:not([type=checkbox]),.pc select{display:block;width:100%;max-width:380px;min-height:48px;margin-top:6px;padding:10px 12px;border:2px solid #8f7ae0;border-radius:4px;background:#fff6e0;color:#1c1330;font:inherit}
+.check{display:flex!important;gap:12px;align-items:flex-start;font-weight:400!important}.check input{width:24px;height:24px;flex:none;margin:2px 0 0;accent-color:#ffc43d}.check b{display:block}.test{background:#ffc43d;color:#1c1330;padding:12px 16px;max-width:none!important}.code{font:700 24px/1.3 ui-monospace,Consolas,monospace;letter-spacing:.06em;background:#110a30;padding:14px 16px;overflow-wrap:anywhere}
+#says{min-height:28px;font-weight:700;color:#ffd65a}.quiet{background:none;border:2px solid #8f7ae0;color:inherit;font:inherit;padding:11px 18px;min-height:46px;border-radius:4px;cursor:pointer}.red{border-color:#ff8f9f}.pc :focus-visible{outline:3px solid #6fd0ff;outline-offset:2px}.bars{display:grid;grid-template-columns:auto 1fr auto;gap:6px 12px;align-items:center;max-width:460px}.bars i{display:block;height:14px;background:#ffc43d;min-width:2px}[hidden]{display:none!important}
+</style></head>
+<body><header class="header"><a class="brand" href="index.html" aria-label="Panjan home"><img src="img/icon.png" width="44" height="44" alt=""><span>PANJAN<sup>™</sup></span></a></header>
+<main class="section night"><div class="pc">
+<h1>For parents</h1>
+<p>Link your teen’s PANJAN account and decide about purchases, online play, friend requests and online time.</p>
+<p class="test"><b>Test version.</b> We’re trying this page out with the alpha. It only works with a game version that has Settings, then Account, then Parental controls.</p>
+<p id="says" role="status"></p>
+<noscript><p>This page needs JavaScript. You can also write to <a href="mailto:Panjan.support@gmail.com">Panjan.support@gmail.com</a>.</p></noscript>
+
+<section id="gate" class="pbox"><h2>Sign in</h2>
+<p>You sign in with a passkey: your fingerprint, your face or the PIN of your phone or computer. There is no password, and we don’t ask for your name or email.</p>
+<div class="row"><button class="btn btn-gold" id="in" type="button">Sign in</button><button class="btn btn-blue" id="new" type="button">I’m new here</button></div>
+<details><summary>I lost my passkey</summary><form id="recover"><label>Your recovery code<input id="rc" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="30" required></label><button class="quiet">Use my recovery code</button></form></details></section>
+
+<section id="once" class="pbox" hidden><h2>Write this down</h2><p>This is your recovery code. It’s the only way back in if you lose your device. We show it once and can’t look it up later.</p><p class="code" id="code"></p><button class="btn btn-gold" id="kept" type="button">I wrote it down</button></section>
+
+<section id="home" hidden><div id="kids"></div>
+<div class="pbox"><h2>Link a player</h2><ol><li>In the game, open Settings, then Account, then Parental controls.</li><li>Choose “Get a code”. It works for 15 minutes.</li><li>Type it here.</li></ol>
+<form id="link"><label>Code from the game<input id="lc" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" required></label><label>What should we call this player here?<input id="ln" autocomplete="off" maxlength="20" placeholder="A nickname is enough"></label>
+<label class="check"><input type="checkbox" id="la" required><span>I’m 18 or older and this player’s parent or legal guardian.</span></label><button class="btn btn-green">Link</button></form></div>
+<div class="pbox"><h2>Your sign-in</h2><p id="keys"></p><div class="row"><button class="quiet" id="more" type="button">Add a passkey from another device</button><button class="quiet" id="out" type="button">Sign out</button><button class="quiet red" id="close" type="button">Delete my parent account</button></div><p>Deleting it also removes every link and setting. The player’s own account stays.</p></div></section>
+
+<h2>What you can do here</h2>
+<ul><li>Turn purchases off, or set a monthly limit.</li><li>Turn online matches off.</li><li>Turn friend requests off.</li><li>Set how many minutes of online matches are allowed in a day.</li><li>See purchases, and the online time of the last 7 days.</li><li>Have the online account deleted.</li></ul>
+<p>The player sees in the game that a parent is linked, what you can see, and every change you make.</p>
+<h2>Children under 13</h2>
+<p>Children under 13 play the campaign on their own computer, without an online account. They can’t play online or buy anything, and the game doesn’t send us information about how they play. So there’s nothing to link.</p>
+<p>If an older child was marked as under 13 by mistake, or if a child under 13 has an online account, write to <a href="mailto:Panjan.support@gmail.com">Panjan.support@gmail.com</a>. We’ll fix it, and we’ll delete the child’s information if you ask.</p>
+<h2>Good to know</h2>
+<ul><li>We can’t check that you’re the parent. The code from the game only shows that the player agreed to link.</li><li>The controls belong to one online account. They don’t cover a different account or other games.</li><li>The single-player campaign isn’t limited. Windows has its own family settings for that.</li><li>Unlinking removes all limits. If a player over 18 wants to be unlinked, they can write to support.</li></ul>
+<h2>What we keep about you</h2>
+<p>A random number, the public half of your passkey, a scrambled copy of your recovery code, and the settings you choose. Your fingerprint or face never leaves your device. We delete all of it when you delete your parent account, or after 24 months without a sign-in if no player is linked. Read more in the <a href="privacy.html#parents">privacy notice</a>.</p>
+<p><a href="index.html">Back to panjan.store</a></p>
+</div></main><script src="parents.js?v=1"></script></body></html>
